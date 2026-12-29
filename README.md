@@ -27,4 +27,18 @@ An exploratory and statistical analysis of dissolved oxygen (`oxygen_mgL`) and n
 
 ## Tech Stack
 
-- Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `matplotlib`, `seaborn`)
+- Python (`streamlit`, `plotly`, `pandas`, `numpy`, `scipy`, `statsmodels`)
+
+## Run the Streamlit Dashboard
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The interactive dashboard (`app.py` + `analysis.py`) includes:
+- Global season, river section, significance level (`α`), and custom CSV upload controls
+- Downstream spatial profiles, distribution explorers (box/violin), and Season × Section heatmaps
+- Automated Spring/Autumn (or any 2-season) Shapiro-Wilk, Levene, T-test / Mann-Whitney U hypothesis testing
+- One-way ANOVA & Tukey HSD confidence interval forest plots
+- Faceted O₂ vs. NO₃ correlation plots and OLS interaction model + What-If nitrate simulator
